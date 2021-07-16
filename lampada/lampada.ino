@@ -23,7 +23,6 @@ unsigned long time_now_function = 0;
 
 int pFunction = 0;
 int
-
 function = 0;
 
 CRGB leds[NUM_LEDS];
@@ -153,14 +152,14 @@ void loop() {
       turnOn(random(5, 361), pS, pV);
     }
 
-    if (function == 2) {
-      periodF = 10000;
+    if(function == 2) {
+      periodF = 60000;
       pS = 100;
-      if (num == 0)
+      if(num == 0)
         turnOn(0, pS, pV);
-      else if (num == 1)
+      else if(num == 1)
         turnOn(120, pS, pV);
-      else if (num == 2)
+      else if(num == 2)
         turnOn(240, pS, pV);
       num = num + 1;
       num = num % 3;
